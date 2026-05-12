@@ -1,0 +1,42 @@
+.skel-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.skel-img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 0;
+}
+
+.skel-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.skel-line {
+    height: 14px;
+    border-radius: 6px;
+}
+
+.skel-btn {
+    height: 40px;
+    border-radius: var(--radius-md);
+    margin-top: 6px;
+}
+
+.w-90 {
+    width: 90%;
+}
+
+.w-70 {
+    width: 70%;
+}
+
+.w-40 {
+    width: 40%;
+}
